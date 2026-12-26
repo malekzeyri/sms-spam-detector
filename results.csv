@@ -1,0 +1,8 @@
+Modèle,Accuracy,Précision (spam),Rappel (spam),F1 (spam),Spams ratés,Fausses alertes,Temps (s)
+Random Forest,0.9913,1.0,0.9313,0.9644,9,0,0.47
+SVM linéaire,0.9865,0.9606,0.9313,0.9457,9,5,0.02
+SVM rbf,0.9826,0.9829,0.8779,0.9274,16,2,1.14
+Régression logistique,0.9807,0.9173,0.9313,0.9242,9,11,0.04
+Naive Bayes,0.9778,1.0,0.8244,0.9038,23,0,0.01
+Arbre de décision,0.971,0.8633,0.916,0.8889,11,19,0.18
+"KNN (k=5, cosinus)",0.971,0.9903,0.7786,0.8718,29,1,0.0
